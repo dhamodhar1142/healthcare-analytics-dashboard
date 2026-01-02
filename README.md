@@ -133,7 +133,7 @@ fig.show()
 - [ ] Real-time alerting via Slack/Teams webhooks
 
 ## Contact
-**Dharma Reddy Dhamodhar**  
+**Dhamodhar Reddy Atla**  
 Clinical SAS Programmer | Healthcare Data Analyst  
 📧 Email: dhamodhar1142@gmail.com  
 💼 LinkedIn: [linkedin.com/in/dhamodhar1142](https://linkedin.com/in/dhamodhar1142)  
